@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java:*)",
+      "Bash(where:*)",
+      "Bash(dir \"C:\\Program Files\\Java\")",
+      "Bash(powershell -Command \"echo $env:JAVA_HOME\")",
+      "Bash(powershell -Command \"echo $env:PATH\")",
+      "Bash(findstr:*)",
+      "Bash(mvn:*)",
+      "Bash(powershell:*)",
+      "Bash(dir \"C:\\Users\\PC\\Downloads\\elasticsearch-9.2.2-windows-x86_64\\elasticsearch-9.2.2\\logs\" /b)",
+      "Bash(dir \"C:\\Users\\PC\\Downloads\\elasticsearch-9.2.2-windows-x86_64\\elasticsearch-9.2.2\\config\\jvm.options.d\")",
+      "Bash(netstat:*)",
+      "Bash(mysql:*)",
+      "Bash(dir \"C:\\Program Files\\MySQL\" /b)",
+      "Bash(start-elasticsearch-docker.bat)",
+      "Bash(cmd /c \"cd /d C:\\Users\\PC\\OneDrive\\Desktop\\doantotnghiep\\e-commerce-BE && start-elasticsearch-docker.bat\")",
+      "Bash(docker logs:*)",
+      "Bash(curl:*)",
+      "Bash(dir:*)",
+      "Bash(start-all-services.bat)",
+      "Bash(ngrok start:*)",
+      "Bash(timeout /t 5)",
+      "Bash(ngrok config add-authtoken:*)",
+      "Bash(npm run dev:ngrok:*)",
+      "Bash(tasklist:*)",
+      "Bash(ipconfig:*)",
+      "Bash(npm install:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(vercel --version:*)",
+      "Bash(cat:*)",
+      "Bash(xargs ls:*)"
+    ]
+  }
+}
